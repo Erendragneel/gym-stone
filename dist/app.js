@@ -109,6 +109,11 @@ function trackingFields(r,e){
   }
   const timeLabel=document.createElement('label');timeLabel.textContent='Start ';const time=document.createElement('input');time.type='time';time.value=r.time||'';
   time.setAttribute('aria-label','Optional start time for '+e.name);time.onchange=()=>{r.time=time.value;save()};timeLabel.append(time);fields.append(timeLabel);
+  const commentLabel=document.createElement('label');commentLabel.className='comment-field';commentLabel.textContent='Comment (optional)';
+  const comment=document.createElement('textarea');comment.rows=3;comment.placeholder='Add notes about this exercise…';comment.value=typeof r.comment==='string'?r.comment:'';
+  comment.setAttribute('aria-label','Comment for '+e.name);
+  comment.onchange=()=>{if(!comment.isConnected)return;if(comment.value)r.comment=comment.value;else delete r.comment;save()};
+  commentLabel.append(comment);fields.append(commentLabel);
   return fields;
 }
 $('add-activity').onclick=()=>{
