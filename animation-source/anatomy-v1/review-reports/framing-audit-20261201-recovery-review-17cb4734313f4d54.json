@@ -1,0 +1,682 @@
+{
+  "entries": [
+    {
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "single-character-source-sheet",
+      "sourceSha256": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "3": {
+          "left": 0,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "4": {
+          "left": 512,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "5": {
+          "left": 1024,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 542
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 26
+        },
+        "1": {
+          "left": 0,
+          "top": 26
+        },
+        "2": {
+          "left": 0,
+          "top": 26
+        },
+        "3": {
+          "left": 0,
+          "top": 4
+        },
+        "4": {
+          "left": 0,
+          "top": 4
+        },
+        "5": {
+          "left": 0,
+          "top": 4
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/female-g1-17_Overhand_Pull_Up-recovered.png",
+      "status": "pass",
+      "notes": "All six recovered complete source panels inspected. Uneven row boundary recovered above old512line, restoring whole hair/fingertips. All hands, toes, limb connections and support contacts intact; only whole-panel padding/translation used.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "single-character-source-sheet",
+      "sourceSha256": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "3": {
+          "left": 0,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "4": {
+          "left": 512,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "5": {
+          "left": 1024,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 542
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 22
+        },
+        "1": {
+          "left": 0,
+          "top": 22
+        },
+        "2": {
+          "left": 0,
+          "top": 22
+        },
+        "3": {
+          "left": 0,
+          "top": 4
+        },
+        "4": {
+          "left": 0,
+          "top": 4
+        },
+        "5": {
+          "left": 0,
+          "top": 4
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/female-g1-18_Wide_Grip_Pull_Up-recovered.png",
+      "status": "pass",
+      "notes": "All six recovered complete source panels inspected. Uneven row boundary recovered above old512line, restoring whole hair/fingertips. All hands, toes, limb connections and support contacts intact; only whole-panel padding/translation used.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "g4-14_Standing_Oblique_Crunch",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca.png",
+      "sourceHash": "c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "single-character-source-sheet",
+      "sourceSha256": "c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "3": {
+          "left": 0,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "4": {
+          "left": 512,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "5": {
+          "left": 1024,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 550
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 4
+        },
+        "1": {
+          "left": 0,
+          "top": 4
+        },
+        "2": {
+          "left": 0,
+          "top": 4
+        },
+        "3": {
+          "left": 0,
+          "top": 12
+        },
+        "4": {
+          "left": 0,
+          "top": 12
+        },
+        "5": {
+          "left": 0,
+          "top": 11
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/female-g4-14_Standing_Oblique_Crunch-recovered.png",
+      "status": "pass",
+      "notes": "All six recovered complete source panels inspected. Uneven row boundary recovered above old512line, restoring whole hair/fingertips. All hands, toes, limb connections and support contacts intact; only whole-panel padding/translation used.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "single-character-source-sheet",
+      "sourceSha256": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "3": {
+          "left": 0,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        },
+        "4": {
+          "left": 512,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        },
+        "5": {
+          "left": 1024,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 520
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 4
+        },
+        "1": {
+          "left": 0,
+          "top": 4
+        },
+        "2": {
+          "left": 0,
+          "top": 4
+        },
+        "3": {
+          "left": 0,
+          "top": 4
+        },
+        "4": {
+          "left": 0,
+          "top": 4
+        },
+        "5": {
+          "left": 0,
+          "top": 4
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/female-guide-seated-reverse-wrist-curl-recovered.png",
+      "status": "pass",
+      "notes": "All six exact untrimmed source panels inspected. Complete original ponytail tips, hands, full shoes and supports preserved; four-pixel outer padding follows full-panel extraction, no missing anatomy invented.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "stretch-arm-circles",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/5567729c06a5e198721ee76c21313d4099da2ea522e8260bf8331198e46b4494.png",
+      "sourceHash": "5567729c06a5e198721ee76c21313d4099da2ea522e8260bf8331198e46b4494",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "single-character-source-sheet",
+      "sourceSha256": "5567729c06a5e198721ee76c21313d4099da2ea522e8260bf8331198e46b4494",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 490
+        },
+        "3": {
+          "left": 0,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "4": {
+          "left": 512,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        },
+        "5": {
+          "left": 1024,
+          "top": 490,
+          "width": 512,
+          "height": 534
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 542
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 25
+        },
+        "1": {
+          "left": 0,
+          "top": 25
+        },
+        "2": {
+          "left": 0,
+          "top": 25
+        },
+        "3": {
+          "left": 0,
+          "top": 4
+        },
+        "4": {
+          "left": 0,
+          "top": 4
+        },
+        "5": {
+          "left": 0,
+          "top": 4
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/male-stretch-arm-circles-recovered.png",
+      "status": "pass",
+      "notes": "All six recovered complete source panels inspected. Uneven row boundary recovered above old512line, restoring whole hair/fingertips. All hands, toes, limb connections and support contacts intact; only whole-panel padding/translation used.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "id": "prenatal-sit-stand",
+      "gender": "prenatal",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/sources/a521e593a99ea162c7419a959d8f3f891751529e61ccd322f294fb6a13cc654b.png",
+      "sourceHash": "a521e593a99ea162c7419a959d8f3f891751529e61ccd322f294fb6a13cc654b",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kind": "prenatal-source-sheet",
+      "sourceSha256": "a521e593a99ea162c7419a959d8f3f891751529e61ccd322f294fb6a13cc654b",
+      "grid": [
+        3,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 512
+        },
+        "3": {
+          "left": 0,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        },
+        "4": {
+          "left": 512,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        },
+        "5": {
+          "left": 1024,
+          "top": 512,
+          "width": 512,
+          "height": 512
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 520
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 4
+        },
+        "1": {
+          "left": 0,
+          "top": 4
+        },
+        "2": {
+          "left": 0,
+          "top": 4
+        },
+        "3": {
+          "left": 0,
+          "top": 4
+        },
+        "4": {
+          "left": 0,
+          "top": 4
+        },
+        "5": {
+          "left": 0,
+          "top": 4
+        }
+      },
+      "trim": 0,
+      "evidence": "framing-audit-20261201/prenatal-prenatal-sit-stand-recovered.png",
+      "status": "pass",
+      "notes": "All six exact untrimmed source panels inspected. Complete original ponytail tips, hands, full shoes and supports preserved; four-pixel outer padding follows full-panel extraction, no missing anatomy invented.",
+      "correctPose": "pass",
+      "equipmentContact": "pass",
+      "anatomy": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02"
+    }
+  ]
+}

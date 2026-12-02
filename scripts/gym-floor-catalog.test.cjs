@@ -48,12 +48,16 @@ for (const id of ['gym-floor-dumbbell-grip-hold', 'gym-floor-suitcase-hold']) {
   assert.equal(window.GymTracking.supportsWeight({}, exercise), true);
   assert.equal(window.GymTracking.supportsDistance({}, exercise), false);
 }
-const {normalizeAnimationCatalog} = require('./verify-motion-package.cjs');
-const normalized = fs.existsSync(path.join(__dirname, 'pinned-motion-delivery.cjs')) ? require('./pinned-motion-delivery.cjs').normalizeCatalogAtlases(catalog) : catalog;
-assert.equal(normalizeAnimationCatalog(normalized).length, 425, 'Original immutable animation proof changed');
-assert.throws(() => normalizeAnimationCatalog(normalized.filter(e => e.id !== specs[0].id)), /Incomplete gym floor/);
+const {normalizeAnimationCatalog, animationCatalog} = require('./verify-motion-package.cjs');
+const intactRelease = catalog.some(e => e.animation?.nativeTransformVersion === 3);
+const normalized = !intactRelease && fs.existsSync(path.join(__dirname, 'pinned-motion-delivery.cjs')) ? require('./pinned-motion-delivery.cjs').normalizeCatalogAtlases(catalog) : catalog;
+// Asset/source integrity is checked by the release gate. These cases exercise
+// classification boundaries for both the historical and intact-pose packages.
+const classify = intactRelease ? rows => animationCatalog(rows).motion : normalizeAnimationCatalog;
+assert.equal(classify(normalized).length, 425, 'Original animation catalog classification changed');
+assert.throws(() => classify(normalized.filter(e => e.id !== specs[0].id)), /Incomplete gym floor/);
 const invalid = structuredClone(normalized); invalid.find(e => e.id === specs[0].id).variants.male.animation = {};
-assert.throws(() => normalizeAnimationCatalog(invalid), /Motion metadata in static guide/);
+assert.throws(() => classify(invalid), /Motion metadata in static guide/);
 const spoof = structuredClone(normalized); spoof.find(e => e.id === 'g0-24_Kettlebell_Swing').equipmentReference = true;
-assert.equal(normalizeAnimationCatalog(spoof).length, 425, 'Arbitrary equipment-reference flags must not bypass the original proof');
+assert.equal(classify(spoof).length, 425, 'Arbitrary equipment-reference flags must not bypass the original proof');
 console.log('PASS: 435 original records preserved; 22 exact variants, general cycling, timed holds, static reference boundaries, muscles and original animation proof.');

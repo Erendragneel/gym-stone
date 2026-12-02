@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "sourceHash": "256d5afb217f64c9bcdb5b79c0bd32b61fa9682005de0eff802eb8ba86cd60a9",
+      "reason": "Rejected by user and visual review: extra arm in right column, unacceptable limb placement and foot clipping across bear-drag-v2. No region of this sheet is approved for release.",
+      "evidence": "independent-review/review.json",
+      "rejectedAt": "2026-12-01"
+    }
+  ]
+}

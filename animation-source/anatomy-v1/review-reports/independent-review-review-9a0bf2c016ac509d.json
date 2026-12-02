@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "method": "Independent inspection of actual rendered source files, every pose/character and static guide; no inherited approval.",
+  "entries": [
+    {
+      "id": "exp-flutter-kick",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png",
+      "sourceHash": "393fbfc7d9f3db0365dc2cff448a2f4dd5af58698632ea2a388ccced2cb6b71b",
+      "sourceGrid": [
+        4,
+        2
+      ],
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain two continuous proportionate arms and legs from shoulders/hips through hands/shoes. Both hands remain on mat, torso stable and head supported; paired legs alternate high/low with foreshortening consistent with the front-oblique view. No separated thighs, shins or shoes."
+        },
+        "female": {
+          "poseIndices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain two continuous proportionate arms and legs from shoulders/hips through hands/shoes. Both hands remain on mat, torso stable and head supported; paired legs alternate high/low with foreshortening consistent with the front-oblique view. No separated thighs, shins or shoes."
+        }
+      },
+      "status": "pass",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png"
+    },
+    {
+      "id": "exp-kneeling-ab-wheel-rollout",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png",
+      "sourceHash": "f6f311ebcb4e0cff258aaaacb9b2fff838082bb5aeaffcc7bf93473774b2ea84",
+      "sourceGrid": [
+        4,
+        2
+      ],
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain coherent continuous knees/shins/ankles and shoulders/elbows/wrists, with natural far-side overlap. Knees and shins remain on mat, wheel on floor and hands on handles; hips move forward into rollout then back without detached limbs."
+        },
+        "female": {
+          "poseIndices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain coherent continuous knees/shins/ankles and shoulders/elbows/wrists, with natural far-side overlap. Knees and shins remain on mat, wheel on floor and hands on handles; hips move forward into rollout then back without detached limbs."
+        }
+      },
+      "status": "pass",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png"
+    },
+    {
+      "id": "exp-incline-machine-chest-press",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png",
+      "sourceHash": "2e1148a80fe8586cead1ab3cbd5ace7914f2a9fec00c930166aa6caf6a60ff70",
+      "sourceGrid": [
+        4,
+        2
+      ],
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain two complete connected arms and legs with consistent proportions. Back/hips remain bench-supported, feet planted and hands gripping machine handles. Lever arms press upward/forward through extension and return; no bar cuts through torso or arm joints."
+        },
+        "female": {
+          "poseIndices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "anatomy": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "notes": "All four poses retain two complete connected arms and legs with consistent proportions. Back/hips remain bench-supported, feet planted and hands gripping machine handles. Lever arms press upward/forward through extension and return; no bar cuts through torso or arm joints."
+        }
+      },
+      "status": "pass",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png"
+    },
+    {
+      "id": "exp-bear-plank-dumbbell-drag",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v2.png",
+      "sourceHash": "256d5afb217f64c9bcdb5b79c0bd32b61fa9682005de0eff802eb8ba86cd60a9",
+      "sourceGrid": [
+        2,
+        2
+      ],
+      "status": "fail",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v2.png",
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1
+          ],
+          "anatomy": [
+            "fail",
+            "fail"
+          ],
+          "equipmentContact": [
+            "fail",
+            "fail"
+          ],
+          "correctPose": [
+            "fail",
+            "fail"
+          ],
+          "notes": "Entire source rejected after independent inspection and Dec1 user correction. Right-column pose has three arms/hands: two open floor palms plus a third dumbbell-gripping hand. Left-column pose must not be salvaged: distorted limb placement/joint orientation and clipped extremity framing were rejected by the user. Full sheet replacement is required; no cell is approved."
+        },
+        "female": {
+          "poseIndices": [
+            2,
+            3
+          ],
+          "anatomy": [
+            "fail",
+            "fail"
+          ],
+          "equipmentContact": [
+            "fail",
+            "fail"
+          ],
+          "correctPose": [
+            "fail",
+            "fail"
+          ],
+          "notes": "Entire source rejected after independent inspection and Dec1 user correction. Right-column pose has three arms/hands: two open floor palms plus a third dumbbell-gripping hand. Left-column pose must not be salvaged: distorted limb placement/joint orientation and clipped extremity framing were rejected by the user. Full sheet replacement is required; no cell is approved."
+        }
+      }
+    },
+    {
+      "id": "exp-standing-hip-extension-machine",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "sourceHash": "4917105b704900b3dd19b00a96468967eceff594158ec063602b7dd42f721bbd",
+      "sourceGrid": [
+        2,
+        2
+      ],
+      "reviewerId": "independent-cache-and-validation-audit",
+      "status": "pass",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1
+          ],
+          "anatomy": [
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass"
+          ],
+          "notes": "Both endpoint poses for each character have continuous natural shoulders/elbows/wrists and hips/knees/ankles; no clipped hands/shoes. Start has working leg vertical beside planted support leg with natural side-view overlap. Extension has distinct working leg backward with knee softly bent; roller stays on BACK of working thigh above knee and rotates with that thigh. Both hands grip front rail, support foot remains flat, trunk upright and unchanged."
+        },
+        "female": {
+          "poseIndices": [
+            2,
+            3
+          ],
+          "anatomy": [
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass"
+          ],
+          "notes": "Both endpoint poses for each character have continuous natural shoulders/elbows/wrists and hips/knees/ankles; no clipped hands/shoes. Start has working leg vertical beside planted support leg with natural side-view overlap. Extension has distinct working leg backward with knee softly bent; roller stays on BACK of working thigh above knee and rotates with that thigh. Both hands grip front rail, support foot remains flat, trunk upright and unchanged."
+        }
+      }
+    },
+    {
+      "id": "exp-hack-squat-machine",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "sourceHash": "64716a76f7a0ba88aa7dfbe1d19a38fab99669323aa2968c93e6d326c8d83499",
+      "sourceGrid": [
+        2,
+        2
+      ],
+      "reviewerId": "independent-cache-and-validation-audit",
+      "status": "pass",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "review": {
+        "male": {
+          "poseIndices": [
+            0,
+            1
+          ],
+          "anatomy": [
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass"
+          ],
+          "notes": "Both endpoint poses of each character have complete natural arms/hands and two connected thighs/knees/calves/ankles/shoes. Extended and deep squat positions maintain back against carriage pad, shoulders under pads, both hands on grips, both soles supported by the angled plate. Squat knees follow visible toes without reversed joints. Same tall outer rails/frame remain fixed while shoulder/back carriage descends, leaving rail above it; no body or own extremity is clipped."
+        },
+        "female": {
+          "poseIndices": [
+            2,
+            3
+          ],
+          "anatomy": [
+            "pass",
+            "pass"
+          ],
+          "equipmentContact": [
+            "pass",
+            "pass"
+          ],
+          "correctPose": [
+            "pass",
+            "pass"
+          ],
+          "notes": "Both endpoint poses of each character have complete natural arms/hands and two connected thighs/knees/calves/ankles/shoes. Extended and deep squat positions maintain back against carriage pad, shoulders under pads, both hands on grips, both soles supported by the angled plate. Squat knees follow visible toes without reversed joints. Same tall outer rails/frame remain fixed while shoulder/back carriage descends, leaving rail above it; no body or own extremity is clipped."
+        }
+      }
+    }
+  ],
+  "reviewerId": "independent-cache-and-validation-audit"
+}

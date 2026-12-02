@@ -1,0 +1,2247 @@
+{
+  "provenanceSha256": "282cbee4949e84e60d636588712d64e16fcd01e226528d1e92efae185e3e8404",
+  "flags": [
+    {
+      "flag": 1,
+      "id": "g0-09_Cable_Hip_Abduction",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c.png",
+      "sourceHash": "f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0001-female-g0-09_Cable_Hip_Abduction-cell1.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.659Z"
+    },
+    {
+      "flag": 2,
+      "id": "g0-09_Cable_Hip_Abduction",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c.png",
+      "sourceHash": "f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0002-female-g0-09_Cable_Hip_Abduction-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 3,
+      "id": "g0-09_Cable_Hip_Abduction",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c.png",
+      "sourceHash": "f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0003-female-g0-09_Cable_Hip_Abduction-cell3.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 4,
+      "id": "g0-09_Cable_Hip_Abduction",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c.png",
+      "sourceHash": "f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0004-female-g0-09_Cable_Hip_Abduction-cell4.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 5,
+      "id": "g0-09_Cable_Hip_Abduction",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c.png",
+      "sourceHash": "f0882a3235aa84e0a431b6162daad8822152339cd800f3884c3c66f5b57e047c",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0005-female-g0-09_Cable_Hip_Abduction-cell5.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 6,
+      "id": "g0-10_Cable_Glute_Kickback",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452.png",
+      "sourceHash": "61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0006-female-g0-10_Cable_Glute_Kickback-cell0.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 7,
+      "id": "g0-10_Cable_Glute_Kickback",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452.png",
+      "sourceHash": "61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0007-female-g0-10_Cable_Glute_Kickback-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 8,
+      "id": "g0-10_Cable_Glute_Kickback",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452.png",
+      "sourceHash": "61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0008-female-g0-10_Cable_Glute_Kickback-cell3.png",
+      "status": "pass-machine",
+      "note": "Upper cable tower rails cross top crop; athlete hair, hands, ankle cuff and full shoes are within panel, no human clipping.",
+      "reviewedAt": "2026-12-01T01:32:08.660Z"
+    },
+    {
+      "flag": 9,
+      "id": "g0-10_Cable_Glute_Kickback",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452.png",
+      "sourceHash": "61a2316324d812d3e08da37b9fd8cf0191675867c8dd0dcd2b78329b4cebb452",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0009-female-g0-10_Cable_Glute_Kickback-cell5.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.006Z"
+    },
+    {
+      "flag": 10,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0010-female-g1-13_Wide_Grip_Lat_Pulldown-cell0.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 11,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0011-female-g1-13_Wide_Grip_Lat_Pulldown-cell1.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 12,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0012-female-g1-13_Wide_Grip_Lat_Pulldown-cell2.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 13,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0013-female-g1-13_Wide_Grip_Lat_Pulldown-cell3.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 14,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0014-female-g1-13_Wide_Grip_Lat_Pulldown-cell4.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 15,
+      "id": "g1-13_Wide_Grip_Lat_Pulldown",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea.png",
+      "sourceHash": "f84151f567805ea6636a2fef4b3378eca9fecb7447727fc92ab6707b303003ea",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0015-female-g1-13_Wide_Grip_Lat_Pulldown-cell5.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 16,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0016-female-g1-14_Close_Neutral_Grip_Pulldown-cell0.png",
+      "status": "pass-machine",
+      "note": "Only upper cable frame/rails leave top crop. Entire head, both hand grips, seat contact and complete feet remain inside each selected pose.",
+      "reviewedAt": "2026-12-01T01:32:19.007Z"
+    },
+    {
+      "flag": 17,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0017-female-g1-14_Close_Neutral_Grip_Pulldown-cell1.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.130Z"
+    },
+    {
+      "flag": 18,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0018-female-g1-14_Close_Neutral_Grip_Pulldown-cell2.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 19,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0019-female-g1-14_Close_Neutral_Grip_Pulldown-cell3.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 20,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0020-female-g1-14_Close_Neutral_Grip_Pulldown-cell4.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 21,
+      "id": "g1-14_Close_Neutral_Grip_Pulldown",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9.png",
+      "sourceHash": "6f2acfbc07783885613e3d9f476d46a51e77c1bc8beebff9e2367b9c949413b9",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0021-female-g1-14_Close_Neutral_Grip_Pulldown-cell5.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 22,
+      "id": "g1-15_Single_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296.png",
+      "sourceHash": "aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0022-female-g1-15_Single_Arm_Cable_Pulldown-cell0.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 23,
+      "id": "g1-15_Single_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296.png",
+      "sourceHash": "aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0023-female-g1-15_Single_Arm_Cable_Pulldown-cell1.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 24,
+      "id": "g1-15_Single_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296.png",
+      "sourceHash": "aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0024-female-g1-15_Single_Arm_Cable_Pulldown-cell2.png",
+      "status": "pass-machine",
+      "note": "Dark top edge is tower metal or cable hardware. Entire raised hand and held attachment, head/hair, legs and shoes remain within crop.",
+      "reviewedAt": "2026-12-01T01:32:27.131Z"
+    },
+    {
+      "flag": 25,
+      "id": "g1-15_Single_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296.png",
+      "sourceHash": "aa9d0606f5b30c62d68f0064cb6b64c87229798f2ee9639eeb9995253e75a296",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0025-female-g1-15_Single_Arm_Cable_Pulldown-cell3.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.284Z"
+    },
+    {
+      "flag": 26,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0026-female-g1-16_Straight_Arm_Cable_Pulldown-cell0.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 27,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0027-female-g1-16_Straight_Arm_Cable_Pulldown-cell1.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 28,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0028-female-g1-16_Straight_Arm_Cable_Pulldown-cell2.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 29,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0029-female-g1-16_Straight_Arm_Cable_Pulldown-cell3.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 30,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0030-female-g1-16_Straight_Arm_Cable_Pulldown-cell4.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 31,
+      "id": "g1-16_Straight_Arm_Cable_Pulldown",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3.png",
+      "sourceHash": "6614f1cc689f3881d10e9b7dec3b113e655f9e00c5afff99cae72820ebc40bd3",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0031-female-g1-16_Straight_Arm_Cable_Pulldown-cell5.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 32,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0032-female-g1-17_Overhand_Pull_Up-cell0.png",
+      "status": "pass-machine",
+      "note": "Cropped upper pulley/tower/rack metal only; full athlete including hair, both hands, feet and grips remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:32:44.285Z"
+    },
+    {
+      "flag": 33,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0033-female-g1-17_Overhand_Pull_Up-cell1.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.923Z"
+    },
+    {
+      "flag": 34,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0034-female-g1-17_Overhand_Pull_Up-cell2.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 35,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0035-female-g1-17_Overhand_Pull_Up-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Top of hair is cut flat against upper panel boundary at pull-up peak; requires untrimmed/recovered whole source panel or alternate.",
+      "reviewedAt": "2026-12-01T01:32:58.043Z"
+    },
+    {
+      "flag": 36,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0036-female-g1-17_Overhand_Pull_Up-cell4.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 37,
+      "id": "g1-17_Overhand_Pull_Up",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da.png",
+      "sourceHash": "4b8d75f000b61b3c8d737623f5cf39fd4ef5727bd7cbc3c4eea00b7911a8d7da",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0037-female-g1-17_Overhand_Pull_Up-cell5.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 38,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0038-female-g1-18_Wide_Grip_Pull_Up-cell0.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 39,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0039-female-g1-18_Wide_Grip_Pull_Up-cell1.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 40,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0040-female-g1-18_Wide_Grip_Pull_Up-cell2.png",
+      "status": "pass-machine",
+      "note": "Top rack uprights alone cross crop; whole head and hands remain visible in these poses.",
+      "reviewedAt": "2026-12-01T01:32:57.924Z"
+    },
+    {
+      "flag": 41,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0041-female-g1-18_Wide_Grip_Pull_Up-cell3.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.697Z"
+    },
+    {
+      "flag": 42,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0042-female-g1-18_Wide_Grip_Pull_Up-cell4.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 43,
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097.png",
+      "sourceHash": "274c026cfe25e367d85c9600727deff972ea05e2f96e247d74423b8272124097",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0043-female-g1-18_Wide_Grip_Pull_Up-cell5.png",
+      "status": "fail-human-clipping",
+      "note": "Peak wide pull-up top hair/scalp is cut by upper source panel edge; head must be recovered from full raw panel or alternate source.",
+      "reviewedAt": "2026-12-01T01:33:22.846Z"
+    },
+    {
+      "flag": 44,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0044-female-g1-21_Machine_High_Row-cell0.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 45,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0045-female-g1-21_Machine_High_Row-cell1.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 46,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0046-female-g1-21_Machine_High_Row-cell2.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 47,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0047-female-g1-21_Machine_High_Row-cell3.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 48,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0048-female-g1-21_Machine_High_Row-cell4.png",
+      "status": "pass-machine",
+      "note": "Rack/tower top leaves crop while whole head, hands and feet remain inside panel.",
+      "reviewedAt": "2026-12-01T01:33:22.698Z"
+    },
+    {
+      "flag": 49,
+      "id": "g1-21_Machine_High_Row",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391.png",
+      "sourceHash": "ea3531d0548e46846d3be6b4e96e41d0a31eaf3a34c901cdab5150f1a787b391",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0049-female-g1-21_Machine_High_Row-cell5.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.722Z"
+    },
+    {
+      "flag": 50,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0050-female-g1-24_Rope_Face_Pull-cell0.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 51,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0051-female-g1-24_Rope_Face_Pull-cell1.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 52,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0052-female-g1-24_Rope_Face_Pull-cell2.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 53,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0053-female-g1-24_Rope_Face_Pull-cell3.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 54,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0054-female-g1-24_Rope_Face_Pull-cell4.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 55,
+      "id": "g1-24_Rope_Face_Pull",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd.png",
+      "sourceHash": "d5865d6caf73da8eb94f466d25342dd7a830b44850ef8cb31252fc16ec6694cd",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0055-female-g1-24_Rope_Face_Pull-cell5.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 56,
+      "id": "g2-10_Cable_Lateral_Raise",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba.png",
+      "sourceHash": "18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0056-female-g2-10_Cable_Lateral_Raise-cell0.png",
+      "status": "pass-machine",
+      "note": "Flag is upper tower/cable hardware only; hair silhouette, both hands including rope grips and full shoes remain inside native crop.",
+      "reviewedAt": "2026-12-01T01:33:30.723Z"
+    },
+    {
+      "flag": 57,
+      "id": "g2-10_Cable_Lateral_Raise",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba.png",
+      "sourceHash": "18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0057-female-g2-10_Cable_Lateral_Raise-cell1.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.144Z"
+    },
+    {
+      "flag": 58,
+      "id": "g2-10_Cable_Lateral_Raise",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba.png",
+      "sourceHash": "18afa0c28075c62d45734cec59ee2b9b3759a9486e0c5c4f2553699615b56cba",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0058-female-g2-10_Cable_Lateral_Raise-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 59,
+      "id": "g2-14_Cable_Front_Raise",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8.png",
+      "sourceHash": "a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0059-female-g2-14_Cable_Front_Raise-cell0.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 60,
+      "id": "g2-14_Cable_Front_Raise",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8.png",
+      "sourceHash": "a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0060-female-g2-14_Cable_Front_Raise-cell1.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 61,
+      "id": "g2-14_Cable_Front_Raise",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8.png",
+      "sourceHash": "a1bd5d5b1ed3c8c1a140027a3c97dc9da654c17c8cbe015d3cf24653045f1ad8",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0061-female-g2-14_Cable_Front_Raise-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 62,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727.png",
+      "sourceHash": "57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0062-female-g2-17_Reverse_Pec_Deck-cell0.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 63,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727.png",
+      "sourceHash": "57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0063-female-g2-17_Reverse_Pec_Deck-cell1.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 64,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727.png",
+      "sourceHash": "57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0064-female-g2-17_Reverse_Pec_Deck-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper cable/pec-deck frame is cropped but complete hair, shoulders, both hand grips and shoes remain visible; no human-edge truncation.",
+      "reviewedAt": "2026-12-01T01:33:39.145Z"
+    },
+    {
+      "flag": 65,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727.png",
+      "sourceHash": "57458258f8353e7006b18e3e2a0f67c4aa3cd4315399631df1f3ef6cb686d727",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0065-female-g2-17_Reverse_Pec_Deck-cell3.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.357Z"
+    },
+    {
+      "flag": 66,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "male",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/5c02d2b230840846d073442d6191417806fe3c85ef4f64cc8964c86b99dbe699.png",
+      "sourceHash": "5c02d2b230840846d073442d6191417806fe3c85ef4f64cc8964c86b99dbe699",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0066-male-g2-17_Reverse_Pec_Deck-cell3.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 67,
+      "id": "g2-17_Reverse_Pec_Deck",
+      "gender": "male",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/5c02d2b230840846d073442d6191417806fe3c85ef4f64cc8964c86b99dbe699.png",
+      "sourceHash": "5c02d2b230840846d073442d6191417806fe3c85ef4f64cc8964c86b99dbe699",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0067-male-g2-17_Reverse_Pec_Deck-cell4.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 68,
+      "id": "g2-24_Cable_External_Rotation",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb.png",
+      "sourceHash": "91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0068-female-g2-24_Cable_External_Rotation-cell0.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 69,
+      "id": "g2-24_Cable_External_Rotation",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb.png",
+      "sourceHash": "91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0069-female-g2-24_Cable_External_Rotation-cell1.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 70,
+      "id": "g2-24_Cable_External_Rotation",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb.png",
+      "sourceHash": "91ea983001704015b9b85dd89da3724721f61c5c4d4975e5e45cd813423947fb",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0070-female-g2-24_Cable_External_Rotation-cell2.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 71,
+      "id": "g3-18_Single_Arm_Cable_Curl",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/fa73eb95968ab47aba9328af1fe1a1b7b4324d7c0d5f861c9fcb120e0723eac6.png",
+      "sourceHash": "fa73eb95968ab47aba9328af1fe1a1b7b4324d7c0d5f861c9fcb120e0723eac6",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0071-female-g3-18_Single_Arm_Cable_Curl-cell1.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 72,
+      "id": "g3-19_Rope_Hammer_Cable_Curl",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/4ac3211db8b4e82da7dd88acfdec6f092a5e7f97b737c451c67bcbc6fdf6e40e.png",
+      "sourceHash": "4ac3211db8b4e82da7dd88acfdec6f092a5e7f97b737c451c67bcbc6fdf6e40e",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0072-female-g3-19_Rope_Hammer_Cable_Curl-cell0.png",
+      "status": "pass-machine",
+      "note": "Edge darkness belongs to machine top frame/rails; full human silhouettes and all gripping hands/feet are retained.",
+      "reviewedAt": "2026-12-01T01:33:47.358Z"
+    },
+    {
+      "flag": 73,
+      "id": "g3-19_Rope_Hammer_Cable_Curl",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/4ac3211db8b4e82da7dd88acfdec6f092a5e7f97b737c451c67bcbc6fdf6e40e.png",
+      "sourceHash": "4ac3211db8b4e82da7dd88acfdec6f092a5e7f97b737c451c67bcbc6fdf6e40e",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0073-female-g3-19_Rope_Hammer_Cable_Curl-cell1.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.210Z"
+    },
+    {
+      "flag": 74,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0074-female-g3-20_Bayesian_Cable_Curl-cell0.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 75,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0075-female-g3-20_Bayesian_Cable_Curl-cell1.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 76,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0076-female-g3-20_Bayesian_Cable_Curl-cell2.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 77,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0077-female-g3-20_Bayesian_Cable_Curl-cell3.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 78,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0078-female-g3-20_Bayesian_Cable_Curl-cell4.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 79,
+      "id": "g3-20_Bayesian_Cable_Curl",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e.png",
+      "sourceHash": "5e27ecdb3dce1443fe7079d5d0da2c5bfc09ca2feb36432bc27d5e2bd6bbf54e",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0079-female-g3-20_Bayesian_Cable_Curl-cell5.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 80,
+      "id": "g3-25_Underhand_Inverted_Row",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49.png",
+      "sourceHash": "038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0080-female-g3-25_Underhand_Inverted_Row-cell0.png",
+      "status": "pass-machine",
+      "note": "Only cable tower or rack posts cross top crop; entire athlete, hands and shoes remain clear of panel edges.",
+      "reviewedAt": "2026-12-01T01:33:56.212Z"
+    },
+    {
+      "flag": 81,
+      "id": "g3-25_Underhand_Inverted_Row",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49.png",
+      "sourceHash": "038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0081-female-g3-25_Underhand_Inverted_Row-cell1.png",
+      "status": "pass-machine",
+      "note": "Upper tower/rack metal alone crosses crop; hands, hair and complete shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:06.385Z"
+    },
+    {
+      "flag": 82,
+      "id": "g3-25_Underhand_Inverted_Row",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49.png",
+      "sourceHash": "038ceef3ede60efd4d9c82e6fdd83e455d93ee657a5999c45cee3d6c5cd3fa49",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0082-female-g3-25_Underhand_Inverted_Row-cell2.png",
+      "status": "pass-machine",
+      "note": "Upper tower/rack metal alone crosses crop; hands, hair and complete shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:06.386Z"
+    },
+    {
+      "flag": 83,
+      "id": "g4-14_Standing_Oblique_Crunch",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca.png",
+      "sourceHash": "c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0083-female-g4-14_Standing_Oblique_Crunch-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Top of ponytail/hair cut flat by upper edge in standing oblique crunch bottom-row cells3,4,5; need full native row recovery.",
+      "reviewedAt": "2026-12-01T01:34:06.662Z"
+    },
+    {
+      "flag": 84,
+      "id": "g4-14_Standing_Oblique_Crunch",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca.png",
+      "sourceHash": "c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0084-female-g4-14_Standing_Oblique_Crunch-cell4.png",
+      "status": "fail-human-clipping",
+      "note": "Top of ponytail/hair cut flat by upper edge in standing oblique crunch bottom-row cells3,4,5; need full native row recovery.",
+      "reviewedAt": "2026-12-01T01:34:06.663Z"
+    },
+    {
+      "flag": 85,
+      "id": "g4-14_Standing_Oblique_Crunch",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca.png",
+      "sourceHash": "c69380e71d1dbc9d38d2a05c90dd081cd9a5d075956bbcaa312924ed3b4729ca",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0085-female-g4-14_Standing_Oblique_Crunch-cell5.png",
+      "status": "fail-human-clipping",
+      "note": "Top of ponytail/hair cut flat by upper edge in standing oblique crunch bottom-row cells3,4,5; need full native row recovery.",
+      "reviewedAt": "2026-12-01T01:34:06.663Z"
+    },
+    {
+      "flag": 86,
+      "id": "g4-15_High_to_Low_Cable_Woodchop",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/14cdc206359bb6e30e0b7bc44990bfa304771dd684b5e9fb3c4ce6deee52f08f.png",
+      "sourceHash": "14cdc206359bb6e30e0b7bc44990bfa304771dd684b5e9fb3c4ce6deee52f08f",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0086-female-g4-15_High_to_Low_Cable_Woodchop-cell4.png",
+      "status": "pass-machine",
+      "note": "Upper tower/rack metal alone crosses crop; hands, hair and complete shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:06.386Z"
+    },
+    {
+      "flag": 87,
+      "id": "g4-16_Low_to_High_Cable_Woodchop",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/2478c2c5c84f81071edfa594656cbdd3734be9ea54e9352a45453225f2a0d126.png",
+      "sourceHash": "2478c2c5c84f81071edfa594656cbdd3734be9ea54e9352a45453225f2a0d126",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0087-female-g4-16_Low_to_High_Cable_Woodchop-cell4.png",
+      "status": "pass-machine",
+      "note": "Upper tower/rack metal alone crosses crop; hands, hair and complete shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:06.386Z"
+    },
+    {
+      "flag": 88,
+      "id": "g4-18_Pallof_Press",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/967af07b772370934fa9ac5f66f41e95348e7e9b6befcf1ebd7c6204d227e7ae.png",
+      "sourceHash": "967af07b772370934fa9ac5f66f41e95348e7e9b6befcf1ebd7c6204d227e7ae",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0088-female-g4-18_Pallof_Press-cell0.png",
+      "status": "pass-machine",
+      "note": "Upper tower/rack metal alone crosses crop; hands, hair and complete shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:06.386Z"
+    },
+    {
+      "flag": 89,
+      "id": "g4-18_Pallof_Press",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/967af07b772370934fa9ac5f66f41e95348e7e9b6befcf1ebd7c6204d227e7ae.png",
+      "sourceHash": "967af07b772370934fa9ac5f66f41e95348e7e9b6befcf1ebd7c6204d227e7ae",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0089-female-g4-18_Pallof_Press-cell1.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.278Z"
+    },
+    {
+      "flag": 90,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0090-female-g4-21_Hanging_Oblique_Knee_Raise-cell0.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 91,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0091-female-g4-21_Hanging_Oblique_Knee_Raise-cell1.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 92,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0092-female-g4-21_Hanging_Oblique_Knee_Raise-cell2.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 93,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0093-female-g4-21_Hanging_Oblique_Knee_Raise-cell3.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 94,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0094-female-g4-21_Hanging_Oblique_Knee_Raise-cell4.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 95,
+      "id": "g4-21_Hanging_Oblique_Knee_Raise",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae.png",
+      "sourceHash": "cea26b9e1b0734f3c0e304d0785959e64a3fb969f0d31b5b4703822b0585a8ae",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0095-female-g4-21_Hanging_Oblique_Knee_Raise-cell5.png",
+      "status": "pass-machine",
+      "note": "Only upper tower/rack posts touch crop; complete raised hands, hair and shoes remain visible inside native panel.",
+      "reviewedAt": "2026-12-01T01:34:15.279Z"
+    },
+    {
+      "flag": 96,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6.png",
+      "sourceHash": "33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0096-female-guide-dumbbell-chest-fly-cell1.png",
+      "status": "fail-human-clipping",
+      "note": "Right red shoe toe cut by right native panel boundary; whole foot not retained.",
+      "reviewedAt": "2026-12-01T01:34:15.399Z"
+    },
+    {
+      "flag": 97,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6.png",
+      "sourceHash": "33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0097-female-guide-dumbbell-chest-fly-cell2.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.350Z"
+    },
+    {
+      "flag": 98,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6.png",
+      "sourceHash": "33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0098-female-guide-dumbbell-chest-fly-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 99,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6.png",
+      "sourceHash": "33d7354042d261c4b9504f82f696b5640bf0c0004ac8a02643a8c8ecd79139d6",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0099-female-guide-dumbbell-chest-fly-cell4.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 100,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830.png",
+      "sourceHash": "a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0100-male-guide-dumbbell-chest-fly-cell1.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 101,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830.png",
+      "sourceHash": "a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0101-male-guide-dumbbell-chest-fly-cell2.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 102,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830.png",
+      "sourceHash": "a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0102-male-guide-dumbbell-chest-fly-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 103,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830.png",
+      "sourceHash": "a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0103-male-guide-dumbbell-chest-fly-cell4.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 104,
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830.png",
+      "sourceHash": "a21a840ba982c9f0550ac2bc8b921174c951ac3166c0aa1d60e1dd5588544830",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0104-male-guide-dumbbell-chest-fly-cell5.png",
+      "status": "fail-human-clipping",
+      "note": "Right shoe toe crosses/truncates at right crop boundary in these male/female chest-fly poses; retain full toe via full-panel recovery or clean alternate.",
+      "reviewedAt": "2026-12-01T01:34:24.351Z"
+    },
+    {
+      "flag": 105,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0105-female-guide-cable-triceps-pushdown-cell0.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.446Z"
+    },
+    {
+      "flag": 106,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0106-female-guide-cable-triceps-pushdown-cell1.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.448Z"
+    },
+    {
+      "flag": 107,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0107-female-guide-cable-triceps-pushdown-cell2.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.448Z"
+    },
+    {
+      "flag": 108,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0108-female-guide-cable-triceps-pushdown-cell3.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.448Z"
+    },
+    {
+      "flag": 109,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0109-female-guide-cable-triceps-pushdown-cell4.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.448Z"
+    },
+    {
+      "flag": 110,
+      "id": "guide-cable-triceps-pushdown",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf.png",
+      "sourceHash": "a588d0c09a4320c5456dedab83207217f36eff395af2835d28f13a1ef34eaebf",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0110-female-guide-cable-triceps-pushdown-cell5.png",
+      "status": "pass-machine",
+      "note": "Top darkness is pulley/tower metal only; all ponytail hair, fingers, hands and shoes remain inside panel.",
+      "reviewedAt": "2026-12-01T01:34:36.448Z"
+    },
+    {
+      "flag": 111,
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "cell": 0,
+      "source": "animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "rect": {
+        "left": 2,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0111-female-guide-seated-reverse-wrist-curl-cell0.png",
+      "status": "fail-human-clipping",
+      "note": "Top ponytail tip touches/cuts flat against source crop boundary; compare full untrimmed panel before approving this hair edge.",
+      "reviewedAt": "2026-12-01T01:34:36.566Z"
+    },
+    {
+      "flag": 112,
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "cell": 1,
+      "source": "animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "rect": {
+        "left": 514,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0112-female-guide-seated-reverse-wrist-curl-cell1.png",
+      "status": "fail-human-clipping",
+      "note": "Top ponytail tip touches/cuts flat against source crop boundary; compare full untrimmed panel before approving this hair edge.",
+      "reviewedAt": "2026-12-01T01:34:36.568Z"
+    },
+    {
+      "flag": 113,
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "cell": 2,
+      "source": "animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "rect": {
+        "left": 1026,
+        "top": 2,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0113-female-guide-seated-reverse-wrist-curl-cell2.png",
+      "status": "fail-human-clipping",
+      "note": "Top ponytail tip is cut flat at native source crop boundary; needs untrimmed/recovered complete hair edge.",
+      "reviewedAt": "2026-12-01T01:34:52.727Z"
+    },
+    {
+      "flag": 114,
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0114-female-guide-seated-reverse-wrist-curl-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Top ponytail tip is cut flat at native source crop boundary; needs untrimmed/recovered complete hair edge.",
+      "reviewedAt": "2026-12-01T01:34:52.729Z"
+    },
+    {
+      "flag": 115,
+      "id": "guide-seated-reverse-wrist-curl",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c.png",
+      "sourceHash": "fb692a82021cbba19b10ac08fb7e2960f73ffb3006acc661fa71c3d0a8ce154c",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0115-female-guide-seated-reverse-wrist-curl-cell5.png",
+      "status": "fail-human-clipping",
+      "note": "Top ponytail tip is cut flat at native source crop boundary; needs untrimmed/recovered complete hair edge.",
+      "reviewedAt": "2026-12-01T01:34:52.729Z"
+    },
+    {
+      "flag": 116,
+      "id": "guide-jumping-jack",
+      "gender": "female",
+      "cell": 5,
+      "source": "animation-source/anatomy-v1/sources/1b78e2fe122bb8b9bd66832ecaf31533f2edc678f84df22b9e87c250a8827bae.png",
+      "sourceHash": "1b78e2fe122bb8b9bd66832ecaf31533f2edc678f84df22b9e87c250a8827bae",
+      "rect": {
+        "left": 1026,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0116-female-guide-jumping-jack-cell5.png",
+      "status": "pass-tight-framing",
+      "note": "Both raised hands and all fingertips are fully drawn with a small background margin; skin only enters four-pixel proximity band, not actual crop boundary.",
+      "reviewedAt": "2026-12-01T01:34:52.848Z"
+    },
+    {
+      "flag": 117,
+      "id": "stretch-arm-circles",
+      "gender": "male",
+      "cell": 4,
+      "source": "animation-source/anatomy-v1/sources/5567729c06a5e198721ee76c21313d4099da2ea522e8260bf8331198e46b4494.png",
+      "sourceHash": "5567729c06a5e198721ee76c21313d4099da2ea522e8260bf8331198e46b4494",
+      "rect": {
+        "left": 514,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0117-male-stretch-arm-circles-cell4.png",
+      "status": "fail-human-clipping",
+      "note": "Raised fingertips cut flat by top of source panel; full hands not retained.",
+      "reviewedAt": "2026-12-01T01:34:52.959Z"
+    },
+    {
+      "flag": 118,
+      "id": "prenatal-sit-stand",
+      "gender": "prenatal",
+      "cell": 3,
+      "source": "animation-source/anatomy-v1/sources/a521e593a99ea162c7419a959d8f3f891751529e61ccd322f294fb6a13cc654b.png",
+      "sourceHash": "a521e593a99ea162c7419a959d8f3f891751529e61ccd322f294fb6a13cc654b",
+      "rect": {
+        "left": 2,
+        "top": 514,
+        "width": 508,
+        "height": 508,
+        "page": 0
+      },
+      "panel": "panels/0118-prenatal-prenatal-sit-stand-cell3.png",
+      "status": "fail-human-clipping",
+      "note": "Standing prenatal peak pose cuts top of ponytail against upper panel edge.",
+      "reviewedAt": "2026-12-01T01:34:53.068Z"
+    }
+  ]
+}

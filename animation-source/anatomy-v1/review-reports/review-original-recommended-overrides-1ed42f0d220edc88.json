@@ -1,0 +1,633 @@
+{
+  "overrides": [
+    {
+      "id": "g1-18_Wide_Grip_Pull_Up",
+      "gender": "male",
+      "source": "gym-quest/animation-source/clean-v18/sheets/male-g1-18_Wide_Grip_Pull_Up-validated-pullup-blueprint-raw.png",
+      "sourceSha256": "4098b3e93ef8c330bbd9e282140b16b65d5f99a1ccd9578afe1982f605e68bbc",
+      "grid": [
+        4,
+        4
+      ],
+      "cellIndices": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "uniqueCellIndices": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "pass",
+      "note": "All16 full raw native source poses viewed. Select4 ascent phases and reverse. Fixed rack, hand contacts retained, full head and limbs visible. Original GIF peak hold6 has clipped hair.",
+      "kind": "single-character-source-sheet"
+    },
+    {
+      "id": "g2-05_Seated_Barbell_Shoulder_Press",
+      "gender": "male",
+      "source": "gym-quest/animation-source/clean-v17/sheets/g2-05_Seated_Barbell_Shoulder_Press.png",
+      "sourceSha256": "3cd579606eee4b9ff196cd9cc6712043f0e100ad304855c1ddcb9867f0bc9072",
+      "grid": [
+        4,
+        4
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "note": "Top8 native male poses directly viewed at raw resolution. Full plates and athlete; hands grip stable bar, back supported and feet grounded. Replace original GIF clipped weight tops.",
+      "kind": "single-character-source-sheet"
+    },
+    {
+      "id": "g4-05_Heel_Touches",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/framing-repairs/g4-05_Heel_Touches.png",
+      "sourceSha256": "1a57c713cf52f6ac0f0f4c0f3919ec27c4d4c99230c2591bcb4b9bcee8156ddc",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Exclude4,5 full-camera mirror flip. Selected0..3 same-view intact heel reach, then reverse. Recognizable one-sided demonstration.",
+      "kind": "single-character-source-sheet"
+    },
+    {
+      "id": "g4-09_Russian_Twist",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/framing-repairs/g4-09_Russian_Twist.png",
+      "sourceSha256": "2a74143bc3a24f4d7436c0e80f53d8648d78abf831cba86553d4e34d9c409c21",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Exclude3..5 camera/lower-body orientation flip. Selected0..2 show intact same-view one-sided torso twist then reverse.",
+      "kind": "single-character-source-sheet"
+    },
+    {
+      "id": "g4-14_Standing_Oblique_Crunch",
+      "gender": "male",
+      "source": "gym-quest/animation-source/clean-v17/sheets/g4-14_Standing_Oblique_Crunch.png",
+      "sourceSha256": "7524427d45789adccfc72ee998dcecf581f15d9b97782681dd21badfc416359d",
+      "grid": [
+        4,
+        4
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "note": "Replace GIF side-kick hold6 with native same-view correct bent-knee crunch0,1,2 and reverse.",
+      "kind": "single-character-source-sheet"
+    },
+    {
+      "id": "g4-24_Copenhagen_Plank",
+      "gender": "male",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/framing-repairs/g4-24_Copenhagen_Plank.png",
+      "sourceSha256": "f828135acd27d9a5aac0d914766e23daabb11de7fbd9a0bdcdecf5855e2d182f",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        3
+      ],
+      "uniqueCellIndices": [
+        3
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell3 coherent high isometric Copenhagen hold, lower leg adducted next to supported upper leg; firstcell0 lower leg separated."
+    },
+    {
+      "id": "g4-24_Copenhagen_Plank",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/female/sheets/g4-24_Copenhagen_Plank.png",
+      "sourceSha256": "81a288d97f2e102c55182cf1c0afd340ccf74fe4e69bfa57faad5c4ba7af793d",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        3
+      ],
+      "uniqueCellIndices": [
+        3
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "note": "Cell3 coherent high isometric Copenhagen hold, lower leg adducted next to supported upper leg; firstcell0 lower leg separated."
+    },
+    {
+      "id": "stretch-calf",
+      "gender": "male",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/male/stretch-calf.png",
+      "sourceSha256": "d002da0eec670fcb59091fb13f0df4aa6859d3f9dd1772431244fc80f15267bf",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        3
+      ],
+      "uniqueCellIndices": [
+        3
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Select actual cell3 static calf stretch, rear leg straight and heel grounded, palms against wall. Firstcell0 setup standing."
+    },
+    {
+      "id": "stretch-calf",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/female/stretch-calf.png",
+      "sourceSha256": "41f8a8dde01824c000cacc81837ed9e33e406b5fb08a434991d7cb7320e79bfb",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        3
+      ],
+      "uniqueCellIndices": [
+        3
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Select actual cell3 static calf stretch, rear leg straight and heel grounded, palms against wall. Firstcell0 setup standing."
+    },
+    {
+      "id": "stretch-quadriceps",
+      "gender": "male",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/male/stretch-quadriceps.png",
+      "sourceSha256": "b7f12e7d5ac25d4eae2978c1931559703e4e30624b886fd2e132aab0f60cdfa4",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "stretch-quadriceps",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/female/stretch-quadriceps.png",
+      "sourceSha256": "3748e2b7be2caac718cddb014ddf6664f3e9136d3db1b9123c42fef2508cbfe6",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "stretch-hamstring",
+      "gender": "male",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/male/stretch-hamstring.png",
+      "sourceSha256": "41ca7e20ea597c2b1b9838fc627641b7891ffcd9f2ab512c7c6b3ec5ae394f16",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "stretch-hamstring",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/female/stretch-hamstring.png",
+      "sourceSha256": "7f6a4c0b6c2b5c2cc141628ad36c30c35a0d53af4ade20bcf7757ce1aed7187d",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "stretch-figure-four",
+      "gender": "male",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/male/stretch-figure-four.png",
+      "sourceSha256": "e12a44bfcb7fbb7e4bf5e7f7470d4b13ce4da251e8dba46ea4c65596fe4dab70",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "stretch-figure-four",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/stretches/female/stretch-figure-four.png",
+      "sourceSha256": "93bf135208246574aac72e25c85f71634a9e04c9af45e0dae841028f99eec992",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        2
+      ],
+      "uniqueCellIndices": [
+        2
+      ],
+      "sequence": [
+        0
+      ],
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Cell2 is actual static stretch hold; firstcell0 is upright setup. All selected native source poses viewed, complete connected body and required supports."
+    },
+    {
+      "id": "guide-overhead-dumbbell-triceps-extension",
+      "gender": "female",
+      "kind": "single-character-source-sheet",
+      "source": "gym-stone-daily-quest-public/animation-source/female/sheets/guide-overhead-dumbbell-triceps-extension.png",
+      "sourceSha256": "aaba83fd4ae1c995acc0230a57edac79e7a30c9b8a93f69fa8f1abc283e0e63b",
+      "grid": [
+        3,
+        2
+      ],
+      "cellIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "uniqueCellIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 512,
+          "height": 480
+        },
+        "1": {
+          "left": 512,
+          "top": 0,
+          "width": 512,
+          "height": 480
+        },
+        "2": {
+          "left": 1024,
+          "top": 0,
+          "width": 512,
+          "height": 480
+        },
+        "3": {
+          "left": 0,
+          "top": 480,
+          "width": 512,
+          "height": 544
+        },
+        "4": {
+          "left": 512,
+          "top": 480,
+          "width": 512,
+          "height": 544
+        },
+        "5": {
+          "left": 1024,
+          "top": 480,
+          "width": 512,
+          "height": 544
+        }
+      },
+      "panelCanvas": {
+        "width": 512,
+        "height": 544
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 0,
+          "top": 51
+        },
+        "1": {
+          "left": 0,
+          "top": 51
+        },
+        "2": {
+          "left": 0,
+          "top": 51
+        },
+        "3": {
+          "left": 0,
+          "top": 0
+        },
+        "4": {
+          "left": 0,
+          "top": 0
+        },
+        "5": {
+          "left": 0,
+          "top": 0
+        }
+      },
+      "trim": 0,
+      "reviewedCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "note": "Raw source intact; divider at480, not512. Top0..2 rectangles480high padtop51/bottom13 onto512x544; bottom3..5 rect544high unpadded. Native0,1,2,3 controlled full extension directly viewed with corrected QA preview, feet aligned. No artwork deformation."
+    }
+  ]
+}

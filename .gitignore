@@ -8,3 +8,5 @@ __pycache__/
 test-fixtures/
 integrate-import.py
 import-markup.py
+_site/
+_site-*/

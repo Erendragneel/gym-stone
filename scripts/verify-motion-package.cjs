@@ -252,6 +252,7 @@ function createManifest(stage, nativeSourceBindings) {
 
 function verifyPackage(stage) {
   const manifest = read(ordinaryFile(stage, MANIFEST_PATH)), release = read(ordinaryFile(stage, 'dist/motion-release.json'));
+  if (manifest.schemaVersion === 2) return require('./verify-anatomy-release.cjs').verifyAnatomyRelease(stage, manifest, release);
   assert(manifest.schemaVersion === 1 && manifest.reviewedExercises === 425 && manifest.pendingExercises === 0, 'Incomplete motion package manifest');
   assert(release.reviewedExercises === 425 && release.pendingExercises === 0 && release.pixelIdentityVerifiedForEveryPackedKeyframe === true && release.lossless === true, 'Incomplete approved motion release');
   const actual = createManifest(stage, manifest.nativeSourceBindings);
@@ -266,7 +267,8 @@ function verifyPackage(stage) {
     animationCatalogSha256: manifest.animationCatalogSha256, nativeSourceBindings: actual.nativeSourceBindings};
 }
 
-module.exports = {MANIFEST_PATH, BURPEE_MANIFEST_PATH, baseMotionRecords, normalizeAnimationCatalog, createBurpeeManifest, createManifest, verifyPackage};
+module.exports = {MANIFEST_PATH, BURPEE_MANIFEST_PATH, animationCatalog, validateAnimation, validateStaticGuides, validateEquipmentReferences,
+  baseMotionRecords, normalizeAnimationCatalog, createBurpeeManifest, createManifest, verifyPackage};
 if (require.main === module) {
   try {
     const result = verifyPackage(path.resolve(process.argv[2] || '.'));

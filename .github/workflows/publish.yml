@@ -23,16 +23,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-      - name: Verify every reviewed animation
-        run: node scripts/verify-motion-package.cjs .
+      - name: Verify all character source poses
+        run: node scripts/verify-anatomy-release.cjs .
       - uses: actions/configure-pages@v5
       - name: Assemble reviewed static app
-        run: |
-          mkdir -p _site
-          cp index.html _site/index.html
-          cp -a dist _site/dist
-          touch _site/.nojekyll
-          test "$(du -sb _site | cut -f1)" -lt 1000000000
+        run: node scripts/assemble-pages.cjs _site
       - id: pages-artifact
         uses: actions/upload-pages-artifact@v4
         with:

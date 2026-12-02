@@ -1,0 +1,1063 @@
+{
+  "scope": "Three redrawn problem exercises, four previously intact calf repairs and four animated supplements; actual whole-pose visual inspection.",
+  "entries": [
+    {
+      "id": "guide-standing-calf-raise",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/male-guide-standing-calf-raise-atlas.webp",
+      "sourceHash": "e80645e0c41193ef84fe896d818358cac6d2a683ccbb07c3ee5c4d0769370216",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-1.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "guide-standing-calf-raise",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/female-guide-standing-calf-raise-atlas.webp",
+      "sourceHash": "f162abd064c06a449818103fef97e365b3cf8f373871556821158a9205c8df6d",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-1.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "guide-standing-dumbbell-calf-raise",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/male-guide-standing-dumbbell-calf-raise-atlas.webp",
+      "sourceHash": "611d5fe003e42157235d4bd3215301a97d4390f75e249d4d98053b91837ef7bd",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-1.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "guide-standing-dumbbell-calf-raise",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/female-guide-standing-dumbbell-calf-raise-atlas.webp",
+      "sourceHash": "e347287f7a889ceaca5dc5d7d6945373e0c575b9c564d65bf3bdfe6eab18b97e",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-1.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-single-leg-standing-calf-raise",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/male-exp-single-leg-standing-calf-raise-atlas.webp",
+      "sourceHash": "8131f4389e6bcd7b9af71a2b37c7a72a6be3186bcf9762003814d3187dfd63bd",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-single-leg-standing-calf-raise",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/female-exp-single-leg-standing-calf-raise-atlas.webp",
+      "sourceHash": "de641d696956e8b9a200bb2c0fb7d0621e48736bf7f5c13eec42097337a3b0f7",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-single-leg-dumbbell-calf-raise",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/male-exp-single-leg-dumbbell-calf-raise-atlas.webp",
+      "sourceHash": "e6357526e9231c01cdd20f181a75254dfdfb2fb44d308ef71464b91d5e18d921",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-single-leg-dumbbell-calf-raise",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/motion-v18/female-exp-single-leg-dumbbell-calf-raise-atlas.webp",
+      "sourceHash": "ee377a3995cee82794241939d2191552b950c201e8a689dc8622aa7127857b4f",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four complete whole-character calf poses inspected for continuous hips/knees/ankles, heel movement, planted forefeet and intact grips. Subtle body rise in bilateral source is retained; no segmented limb motion.",
+      "evidence": "review-root/page-2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-burpee",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/burpee-motion/male-exp-burpee-atlas.webp",
+      "sourceHash": "1b6df63b88fabcdd40b7bccd582210ad7cde9ba71ffd0bfb32ec66565a9ce64a",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All nine forward phases inspected: stand, squat, plank, push-up, return, tuck, squat, jump, landing. Complete anatomy and floor contacts; one-shot traversal retained.",
+      "evidence": "review-root/page-3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-burpee",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/burpee-motion/female-exp-burpee-atlas.webp",
+      "sourceHash": "8f2d98eff21b57f3c73d3b17b9cc6751db1fe548106a8c7b9d20df9106cf9c52",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All nine forward phases inspected: stand, squat, plank, push-up, return, tuck, squat, jump, landing. Complete anatomy and floor contacts; one-shot traversal retained.",
+      "evidence": "review-root/page-3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-russian-twist",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/male-kettlebell-russian-twist-atlas.webp",
+      "sourceHash": "2495539107655fab36b38c0ace686014cc72854bedd3a462edc2ac74cd2dc52e",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected; continuously drawn seated trunk/hips and limbs, both hands maintain kettlebell grip through left-to-right torso rotation.",
+      "evidence": "review-root/page-3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-russian-twist",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/female-kettlebell-russian-twist-atlas.webp",
+      "sourceHash": "f68617ec409e29bf4f750ff65c9d043f3225ae0021715cab28414106ad9ac609",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected; continuously drawn seated trunk/hips and limbs, both hands maintain kettlebell grip through left-to-right torso rotation.",
+      "evidence": "review-root/page-3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-sit-up",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/male-kettlebell-sit-up-atlas.webp",
+      "sourceHash": "43efd728ebf5b05f40961a95eedf97eff259771a9006728c3e65cc3f61ad14f9",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected, continuously drawn torso/hip/knees/ankles with both feet planted; hands hold kettlebell at chest.",
+      "evidence": "review-root/page-4.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-sit-up",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/female-kettlebell-sit-up-atlas.webp",
+      "sourceHash": "428fb63f7b3f054e614ca85edf78a0a43948b71cf6ce219b56e8c3534e678278",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected, continuously drawn torso/hip/knees/ankles with both feet planted; hands hold kettlebell at chest.",
+      "evidence": "review-root/page-4.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-halo",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/male-kettlebell-halo-atlas.webp",
+      "sourceHash": "7c58f0a6ac6fc11ddff8f875881899585ad21b49022c16972da897e11b07e97d",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected; continuous shoulders/elbows/wrists, two hands gripping kettlebell around head, stable standing legs.",
+      "evidence": "review-root/page-4.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "kettlebell-halo",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/dist/assets/kettlebell-motion/female-kettlebell-halo-atlas.webp",
+      "sourceHash": "17dbd28ad12ff7e0cb788bb864d419fcb6c16fa5b31fcbdf38edc89b9772485b",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight phases inspected; continuous shoulders/elbows/wrists, two hands gripping kettlebell around head, stable standing legs.",
+      "evidence": "review-root/page-4.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-flutter-kick",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png",
+      "sourceHash": "393fbfc7d9f3db0365dc2cff448a2f4dd5af58698632ea2a388ccced2cb6b71b",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full bodies inspected. Connected separate legs; raised leg switches from athlete left in first column to right in third, shown from foot-end elevated camera. Both hands beside hips, torso stationary on mat.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-flutter-kick",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png",
+      "sourceHash": "393fbfc7d9f3db0365dc2cff448a2f4dd5af58698632ea2a388ccced2cb6b71b",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full bodies inspected. Connected separate legs; raised leg switches from athlete left in first column to right in third, shown from foot-end elevated camera. Both hands beside hips, torso stationary on mat.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/flutter-kick-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-kneeling-ab-wheel-rollout",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png",
+      "sourceHash": "f6f311ebcb4e0cff258aaaacb9b2fff838082bb5aeaffcc7bf93473774b2ea84",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full drawings inspected. Continuous shoulders/elbows/wrists/hips/knees/ankles. Both hands on same wheel axle; knees supported on mat, wheel moves along floor. Hidden far arm/leg follows normal side-view occlusion.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-kneeling-ab-wheel-rollout",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png",
+      "sourceHash": "f6f311ebcb4e0cff258aaaacb9b2fff838082bb5aeaffcc7bf93473774b2ea84",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full drawings inspected. Continuous shoulders/elbows/wrists/hips/knees/ankles. Both hands on same wheel axle; knees supported on mat, wheel moves along floor. Hidden far arm/leg follows normal side-view occlusion.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/ab-wheel.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-incline-machine-chest-press",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png",
+      "sourceHash": "2e1148a80fe8586cead1ab3cbd5ace7914f2a9fec00c930166aa6caf6a60ff70",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full drawings inspected. Connected shoulders/arms/hands and separate legs. Both hands stay on lever grips; feet planted, back seated on inclined pad. Lever press forward-up then return, no circular cutout shoulder joints.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-incline-machine-chest-press",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png",
+      "sourceHash": "2e1148a80fe8586cead1ab3cbd5ace7914f2a9fec00c930166aa6caf6a60ff70",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight full drawings inspected. Connected shoulders/arms/hands and separate legs. Both hands stay on lever grips; feet planted, back seated on inclined pad. Lever press forward-up then return, no circular cutout shoulder joints.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/incline-machine-press.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-cable-drag-curl",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/cable-drag-curl-v2.png",
+      "sourceHash": "a812cbc3a3eac27c9213f0a7e003f301c743f633da647f3728f39bb708089dab",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight complete redrawn poses inspected. Elbows move backward as bar drags close to trunk; both hands maintain bar grip. Cable clip now attaches centrally between both hands with continuous taut cable to low pulley. All body joints connected.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/cable-drag-curl-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-cable-drag-curl",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/cable-drag-curl-v2.png",
+      "sourceHash": "a812cbc3a3eac27c9213f0a7e003f301c743f633da647f3728f39bb708089dab",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight complete redrawn poses inspected. Elbows move backward as bar drags close to trunk; both hands maintain bar grip. Cable clip now attaches centrally between both hands with continuous taut cable to low pulley. All body joints connected.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/cable-drag-curl-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-close-grip-barbell-bench-press",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/close-grip-bench.png",
+      "sourceHash": "288e688f7652e2e5dd7d868ce2834a5af4b426dadd8030b720e405a59d22c5fa",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight intact poses inspected. Bar now lowers to lower sternum rather than face, shoulder-width hands on bar, elbows tucked, supported back and planted feet.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/close-grip-bench.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-close-grip-barbell-bench-press",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/close-grip-bench.png",
+      "sourceHash": "288e688f7652e2e5dd7d868ce2834a5af4b426dadd8030b720e405a59d22c5fa",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight intact poses inspected. Bar now lowers to lower sternum rather than face, shoulder-width hands on bar, elbows tucked, supported back and planted feet.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/close-grip-bench.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-crossover-step-up",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/crossover-step-up.png",
+      "sourceHash": "2ff9179518f5674b8f5275fcdd56e78a7b6797bf216846df3047e40289d0ec69",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight intact drawings inspected. Crossed step starts with working foot on box, drives to single-leg stand, free knee raises then controlled descent. Two legs remain continuous; full working sole supported.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/crossover-step-up.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-crossover-step-up",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/crossover-step-up.png",
+      "sourceHash": "2ff9179518f5674b8f5275fcdd56e78a7b6797bf216846df3047e40289d0ec69",
+      "sourceCells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All eight intact drawings inspected. Crossed step starts with working foot on box, drives to single-leg stand, free knee raises then controlled descent. Two legs remain continuous; full working sole supported.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/crossover-step-up.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-standing-hip-extension-machine",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "sourceHash": "4917105b704900b3dd19b00a96468967eceff594158ec063602b7dd42f721bbd",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Side-mounted rotary lever roller stays against BACK of moving thigh above knee and moves with hip extension. Supporting foot stays grounded, both hands on front rail, distinct continuous legs and arms.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-standing-hip-extension-machine",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "sourceHash": "4917105b704900b3dd19b00a96468967eceff594158ec063602b7dd42f721bbd",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Side-mounted rotary lever roller stays against BACK of moving thigh above knee and moves with hip extension. Supporting foot stays grounded, both hands on front rail, distinct continuous legs and arms.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-extension-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-hack-squat-machine",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "sourceHash": "64716a76f7a0ba88aa7dfbe1d19a38fab99669323aa2968c93e6d326c8d83499",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Same tall fixed frame/rails and footplate; padded loaded sled descends while stationary rail remains above. Back/shoulders supported, both hands on grips, soles planted and continuous knees/ankles.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-hack-squat-machine",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "sourceHash": "64716a76f7a0ba88aa7dfbe1d19a38fab99669323aa2968c93e6d326c8d83499",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Same tall fixed frame/rails and footplate; padded loaded sled descends while stationary rail remains above. Back/shoulders supported, both hands on grips, soles planted and continuous knees/ankles.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hack-squat-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-hip-thrust-machine",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-thrust-v2.png",
+      "sourceHash": "95368cfe19959fd69f08f62bff4b42663f21fe7e6248af5b671c596beca353d9",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Shoulder support, feet and hands remain connected to bench/platform/grips. Hip pad moves with pelvis from lowered to torso-thigh alignment, linked resistance stack rises visibly. No malformed knees, hips or shoulder fragments.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-thrust-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-hip-thrust-machine",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-thrust-v2.png",
+      "sourceHash": "95368cfe19959fd69f08f62bff4b42663f21fe7e6248af5b671c596beca353d9",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Shoulder support, feet and hands remain connected to bench/platform/grips. Hip pad moves with pelvis from lowered to torso-thigh alignment, linked resistance stack rises visibly. No malformed knees, hips or shoulder fragments.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/hip-thrust-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-landmine-squat",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/landmine-squat-v2.png",
+      "sourceHash": "6d31854ea9e3391fd966fa833b205ab1e0cc3d3b78306f3366d5873ff6948e53",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete whole bodies inspected. Both hands maintain weighted free end, continuous straight bar attaches to floor pivot. Standing-to-squat flexion has planted feet, connected hips/knees/ankles and elbows. Projected bar length varies with drawn three-quarter perspective; no separate/telescoping bar segment is drawn.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/landmine-squat-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-landmine-squat",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/landmine-squat-v2.png",
+      "sourceHash": "6d31854ea9e3391fd966fa833b205ab1e0cc3d3b78306f3366d5873ff6948e53",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete whole bodies inspected. Both hands maintain weighted free end, continuous straight bar attaches to floor pivot. Standing-to-squat flexion has planted feet, connected hips/knees/ankles and elbows. Projected bar length varies with drawn three-quarter perspective; no separate/telescoping bar segment is drawn.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/landmine-squat-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-leg-press-calf-raise",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/leg-press-calf-v2.png",
+      "sourceHash": "225755eb856d8ba72df13dc26b6ace83385224d77d04617ddd06abd4c69abe23",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Knees remain softly extended while ankles plantarflex between stretch/press. Forefeet on low plate edge, heels free below edge and visibly raise. Back/hips supported, hands on grips, no detached calves/feet.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/leg-press-calf-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-leg-press-calf-raise",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/leg-press-calf-v2.png",
+      "sourceHash": "225755eb856d8ba72df13dc26b6ace83385224d77d04617ddd06abd4c69abe23",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four complete bodies inspected. Knees remain softly extended while ankles plantarflex between stretch/press. Forefeet on low plate edge, heels free below edge and visibly raise. Back/hips supported, hands on grips, no detached calves/feet.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/leg-press-calf-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-air-bike",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/air-bike-v3.png",
+      "sourceHash": "3b0cae9c01e4972c47a42c955d5cc60c058ad763cef1f38ae88f2989a369f22e",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full front-view bodies inspected. Raised knee and upper pedal clearly switch screen sides, each shoe remains on own opposite crank pedal, hands grip reciprocal handles and hips remain seated. Two separate connected legs/arms.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/air-bike-v3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-air-bike",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/air-bike-v3.png",
+      "sourceHash": "3b0cae9c01e4972c47a42c955d5cc60c058ad763cef1f38ae88f2989a369f22e",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full front-view bodies inspected. Raised knee and upper pedal clearly switch screen sides, each shoe remains on own opposite crank pedal, hands grip reciprocal handles and hips remain seated. Two separate connected legs/arms.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/air-bike-v3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-elliptical-trainer",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/elliptical-v3.png",
+      "sourceHash": "f5932a9121aabd89bf0741290d10744e84459bd1160a6413fa0b60d8dc0d9851",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full front-view bodies inspected. Forward/bent knee and footplate swap screen sides while opposite leg extends back; both soles on footplates, hands on reciprocal handles, torso centered. All joints continuous.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/elliptical-v3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-elliptical-trainer",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/elliptical-v3.png",
+      "sourceHash": "f5932a9121aabd89bf0741290d10744e84459bd1160a6413fa0b60d8dc0d9851",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full front-view bodies inspected. Forward/bent knee and footplate swap screen sides while opposite leg extends back; both soles on footplates, hands on reciprocal handles, torso centered. All joints continuous.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/elliptical-v3.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-thoracic-open-book",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/openbook-v2.png",
+      "sourceHash": "c781c65432472541bc535dc5f70fa199687165e919deee59127c277e1342e673",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full overhead bodies inspected. Start has hands stacked on floor in front; open position has both complete arms extended in opposite directions, palms visible, knees stay bent/stacked. Custom complete-panel crops exclude neighboring fingertips without clipping any own hand; whole-panel padding aligns the fixed camera.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/openbook-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30",
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 600,
+          "height": 631
+        },
+        "1": {
+          "left": 610,
+          "top": 0,
+          "width": 636,
+          "height": 631
+        },
+        "2": {
+          "left": 0,
+          "top": 631,
+          "width": 600,
+          "height": 632
+        },
+        "3": {
+          "left": 610,
+          "top": 631,
+          "width": 636,
+          "height": 632
+        }
+      },
+      "panelCanvas": {
+        "width": 636,
+        "height": 632
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 18,
+          "top": 0
+        },
+        "1": {
+          "left": 0,
+          "top": 0
+        },
+        "2": {
+          "left": 18,
+          "top": 0
+        },
+        "3": {
+          "left": 0,
+          "top": 0
+        }
+      },
+      "trim": 0
+    },
+    {
+      "id": "exp-thoracic-open-book",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/openbook-v2.png",
+      "sourceHash": "c781c65432472541bc535dc5f70fa199687165e919deee59127c277e1342e673",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All four full overhead bodies inspected. Start has hands stacked on floor in front; open position has both complete arms extended in opposite directions, palms visible, knees stay bent/stacked. Custom complete-panel crops exclude neighboring fingertips without clipping any own hand; whole-panel padding aligns the fixed camera.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/openbook-v2.png",
+      "reviewer": "root",
+      "reviewedAt": "2026-11-30",
+      "sourceRects": {
+        "0": {
+          "left": 0,
+          "top": 0,
+          "width": 600,
+          "height": 631
+        },
+        "1": {
+          "left": 610,
+          "top": 0,
+          "width": 636,
+          "height": 631
+        },
+        "2": {
+          "left": 0,
+          "top": 631,
+          "width": 600,
+          "height": 632
+        },
+        "3": {
+          "left": 610,
+          "top": 631,
+          "width": 636,
+          "height": 632
+        }
+      },
+      "panelCanvas": {
+        "width": 636,
+        "height": 632
+      },
+      "panelOffsets": {
+        "0": {
+          "left": 18,
+          "top": 0
+        },
+        "1": {
+          "left": 0,
+          "top": 0
+        },
+        "2": {
+          "left": 18,
+          "top": 0
+        },
+        "3": {
+          "left": 0,
+          "top": 0
+        }
+      },
+      "trim": 0
+    },
+    {
+      "id": "exp-bear-plank-dumbbell-drag",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v6.png",
+      "sourceHash": "1e4b979f2b113880139cac7369b589c42b0c706524ca416e5cd0b63fc127ff6a",
+      "sourceCells": [
+        0,
+        1
+      ],
+      "status": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four full replacement poses inspected at full size. Exactly two connected arms/hands and two bent legs/feet per athlete. One support palm stays planted while the other hand grips and drags the dumbbell across to the opposite side. Compact bent-knee hover, toe contacts and complete hair/fingers/shoes have clear margins. Earlier malformed source is rejected.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v6.png"
+    },
+    {
+      "id": "exp-bear-plank-dumbbell-drag",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v6.png",
+      "sourceHash": "1e4b979f2b113880139cac7369b589c42b0c706524ca416e5cd0b63fc127ff6a",
+      "sourceCells": [
+        2,
+        3
+      ],
+      "status": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "Four full replacement poses inspected at full size. Exactly two connected arms/hands and two bent legs/feet per athlete. One support palm stays planted while the other hand grips and drags the dumbbell across to the opposite side. Compact bent-knee hover, toe contacts and complete hair/fingers/shoes have clear margins. Earlier malformed source is rejected.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/bear-drag-v6.png"
+    },
+    {
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "male",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/chest-fly-framing-male-v1.png",
+      "sourceHash": "5b795a8dcef7edbf645b3812ccfe906bd5dd5af79c9bc80822371aa3a89e9ab7",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All six redrawn male panels inspected. Complete rounded shoe toes/soles, fingers, dumbbells and bench now inside safe borders. Two continuous arms maintain dumbbell grips through wide-open to closed fly, elbows softly bent, head/back/hips supported and both feet planted. Select five ascent poses and reverse without blended limbs.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/chest-fly-framing-male-v1.png"
+    },
+    {
+      "id": "guide-dumbbell-chest-fly",
+      "gender": "female",
+      "source": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/chest-fly-framing-female-v1.png",
+      "sourceHash": "b10c9b42de0b965850dfeb9ac444f13c5e6af3333c746cef7af53b605c35e074",
+      "sourceCells": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "pass",
+      "reviewer": "root",
+      "reviewedAt": "2026-12-02",
+      "anatomy": "pass",
+      "equipmentContact": "pass",
+      "correctPose": "pass",
+      "notes": "All six redrawn female panels inspected. Both entire shoes/soles, hands, weights, hair and bench fit within each panel. Natural connected shoulders/elbows/wrists/hips/knees/ankles with supported body and planted soles through a recognizable wide-to-closed dumbbell fly. Select five ascent poses and reverse; no segmented intermediate anatomy.",
+      "evidence": "gym-stone-daily-quest-public/animation-source/anatomy-v1/redraws/chest-fly-framing-female-v1.png"
+    }
+  ]
+}

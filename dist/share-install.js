@@ -96,7 +96,9 @@
   syncInstall();
   if ('serviceWorker' in navigator && window.isSecureContext) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {
+      navigator.serviceWorker.register('./sw.js', {updateViaCache: 'none'}).then(registration => {
+        window.dispatchEvent(new CustomEvent('gym-service-worker-registration', {detail: registration}));
+      }).catch(() => {
         $('offline-note').textContent = 'Offline setup could not finish. Open the official website online to try again.';
       });
     });

@@ -1,8 +1,9 @@
 /* Offline app shell. Exercise animations and local OCR files are cached as used. */
 const CACHE_PREFIX = 'gym-stone-';
-const SHELL_CACHE = CACHE_PREFIX + 'shell-v51-progress-sheet';
-const MEDIA_CACHE = CACHE_PREFIX + 'media-v27-motion-art';
+const SHELL_CACHE = CACHE_PREFIX + 'shell-v52-anatomy-progress';
+const MEDIA_CACHE = CACHE_PREFIX + 'media-v28-intact-poses';
 const SHELL = [
+  './app-updates.js?v=1', './app-updates.css?v=1',
   "./machine-guide.html",
   "./machine-guide.css?v=1",
   "./machine-guide.js?v=1",
@@ -149,7 +150,13 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => {
       const cache = await caches.open(MEDIA_CACHE), hit = await cache.match(request);
       if (hit) return hit;
-      const response = await fetch(request);
+      let response = await fetch(request);
+      // A cached older app can still request an atlas from its original release.
+      // Keep its exact bytes accessible while the current package uses intact poses.
+      const legacyAsset = url.pathname.slice(scope.pathname.length);
+      if (response.status === 404 && /^assets\/motion-v18\/[A-Za-z0-9_.-]+-atlas\.webp$/.test(legacyAsset)) {
+        response = await fetch('https://raw.githubusercontent.com/Erendragneel/gym-stone/76eb1b45eee1a0176db9d06e2158a07c2e9ed1af/dist/' + legacyAsset, {mode:'cors',credentials:'omit'});
+      }
       if (response.ok && response.status === 200) {
         try { await cache.put(request, response.clone()); const keys = await cache.keys(); if (keys.length > 900) await cache.delete(keys[0]); } catch {}
       }
